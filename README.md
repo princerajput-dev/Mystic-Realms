@@ -11,12 +11,9 @@
 
 ## 👨‍💻 About
 
-Hi! I'm Prince, a final year student
-passionate about Android development.
+Hi! I'm Prince,
 This project is part of my Kotlin learning
-journey before moving to Android Studio
-and Jetpack Compose.
-
+journey 
 Mystic Realms started as a simple RPG and
 grew into a multi-file project with real
 game systems — built completely from scratch
@@ -159,12 +156,6 @@ V2/
    **Game asks for input but nothing happens**
    - The game needs keyboard input
    - Check your IntelliJ console is active
-
-## 👨‍💻 Author
-
-**Prince**
-Final Year Student | Android Developer in Progress 🚀
-
 ---
 
 ### 📫 Connect With Me
